@@ -10,3 +10,5 @@ nestedTooltipsPage.addRangeSetting("showDelay", 150, 0, 1000, 5, "Show Time", "T
 nestedTooltipsPage.addRangeSetting("hideDelay", 50, 0, 1000, 5, "Hide Time", "The time in milliseconds until the tooltip disappears after leaving an element.");
 nestedTooltipsPage.addRangeSetting("graceDelay", 300, 0, 2000, 5, "Hide Time when locked", "The time in milliseconds until the tooltip disappears after leaving an element when the tooltip is locked.");
 nestedTooltipsPage.addRangeSetting("lockDelay", 500, 0, 10000, 5, "Lock Time", "The time in milliseconds until the tooltip locks and allows you to enter it with your mouse to access nested tooltips.");
+
+nestedTooltipsPage.addEnumSetting("compareEquippedItem", "On Keypress", ["Never", "On Keypress", "Always"], "Compare With Equipped Item", "In the character screen, shows the tooltip of the item that the selected character has equipped in the same slot next to the tooltip of a stash or ground item.\n\nOn Keypress: when you press the \'Compare Item Tooltips\' key while the item tooltip is open.");

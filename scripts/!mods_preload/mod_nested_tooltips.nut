@@ -62,5 +62,6 @@
 
 	::Hooks.registerJS("ui/mods/msu/nested_tooltips.js");
 	::Hooks.registerJS("ui/mods/msu/nested_tooltips_companions.js");
+	::Hooks.registerJS("ui/mods/msu/nested_tooltips_item_comparison.js");
 	::Hooks.registerCSS("ui/mods/msu/css/nested_tooltips.css");
 });

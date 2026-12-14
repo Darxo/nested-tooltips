@@ -41,3 +41,10 @@ NestedTooltipsJSConnection.prototype.updateNestedTooltipTextStyle = function (_s
 {
 	MSU.NestedTooltip.TextStyle = _styleString;
 }
+
+// The equipped item's tooltip for the item comparison: { Tooltip, TooltipParams } or null
+NestedTooltipsJSConnection.prototype.queryItemComparisonTooltip = function (_data, _callback)
+{
+	if (this.mSQHandle !== null)
+		SQ.call(this.mSQHandle, "queryItemComparisonTooltip", _data, _callback);
+}
